@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<meta name="referrer" content="no-referrer">
+<title>Au-dessus de Belfort</title>
+<meta name="description" content="Un vol libre en montgolfière au-dessus de Belfort, pour Mac.">
+<link rel="icon" href="icone.png">
+<style>
+:root {
+  --chat: #17120f;      /* the cat, and the letters on the envelope */
+  --rouge: #cc1f2d;
+  --paille: #f1da7c;
+  --bleu: #1b74aa;
+  --bord: clamp(1.5rem, 6vw, 6.5rem);
+}
+* { box-sizing: border-box; margin: 0; }
+body {
+  background: var(--bleu); color: var(--chat);
+  font: 1.1875rem/1.55 ui-rounded, "SF Pro Rounded", system-ui, sans-serif;
+}
+h1, h2, .prendre { font-family: "Arial Rounded MT Bold", ui-rounded, "SF Pro Rounded", system-ui, sans-serif; font-weight: 700; }
+h1 { font-size: clamp(2.9rem, 6.6vw, 6.4rem); line-height: 1.02; letter-spacing: -0.02em; }
+h2 { font-size: clamp(1.7rem, 2.6vw, 2.3rem); line-height: 1.15; }
+a:focus-visible { outline: 4px solid var(--chat); outline-offset: 4px; }
+
+.ciel { position: relative; }
+.ciel > img { display: block; width: 100%; height: min(100svh, 62vw); min-height: 40rem; object-fit: cover; object-position: 74% 30%; }
+.mots { position: absolute; left: var(--bord); top: clamp(2.5rem, 9vh, 6rem); width: min(46%, 38rem); }
+.mots p { margin-top: 1.1rem; max-width: 27em; }
+.prendre {
+  display: inline-block; margin-top: 1.8rem; padding: .85em 1.5em; border-radius: .7rem;
+  background: var(--rouge); color: #fff; font-size: 1.3rem; text-decoration: none;
+}
+.prendre:hover { background: #a91723; }
+.mots .petit { margin-top: .9rem; font-size: 1rem; line-height: 1.45; }
+
+.marches { height: 208px; background-repeat: repeat-x; background-position: 50% 100%; }
+.ciel .marches { position: absolute; left: 0; right: 0; bottom: -1px; background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='576' height='208'><path fill='%23f1da7c' d='M0 182h48V208h-48z'/><path fill='%23cc1f2d' d='M0 156h48v26h-48z'/><path fill='%23fbf3da' d='M-1 156h2v26h-2z'/><path fill='%23f1da7c' d='M48 156h48V208h-48z'/><path fill='%23cc1f2d' d='M48 130h48v26h-48z'/><path fill='%23fbf3da' d='M47 130h2v26h-2z'/><path fill='%23f1da7c' d='M96 130h48V208h-48z'/><path fill='%23cc1f2d' d='M96 104h48v26h-48z'/><path fill='%23fbf3da' d='M95 104h2v26h-2z'/><path fill='%23f1da7c' d='M144 104h48V208h-48z'/><path fill='%23cc1f2d' d='M144 78h48v26h-48z'/><path fill='%23fbf3da' d='M143 78h2v26h-2z'/><path fill='%23f1da7c' d='M192 78h48V208h-48z'/><path fill='%23cc1f2d' d='M192 52h48v26h-48z'/><path fill='%23fbf3da' d='M191 52h2v26h-2z'/><path fill='%23f1da7c' d='M240 52h48V208h-48z'/><path fill='%23cc1f2d' d='M240 26h48v26h-48z'/><path fill='%23fbf3da' d='M239 26h2v26h-2z'/><path fill='%23f1da7c' d='M288 26h48V208h-48z'/><path fill='%23cc1f2d' d='M288 0h48v26h-48z'/><path fill='%23fbf3da' d='M287 0h2v26h-2z'/><path fill='%23f1da7c' d='M336 52h48V208h-48z'/><path fill='%23cc1f2d' d='M336 26h48v26h-48z'/><path fill='%23fbf3da' d='M335 26h2v26h-2z'/><path fill='%23f1da7c' d='M384 78h48V208h-48z'/><path fill='%23cc1f2d' d='M384 52h48v26h-48z'/><path fill='%23fbf3da' d='M383 52h2v26h-2z'/><path fill='%23f1da7c' d='M432 104h48V208h-48z'/><path fill='%23cc1f2d' d='M432 78h48v26h-48z'/><path fill='%23fbf3da' d='M431 78h2v26h-2z'/><path fill='%23f1da7c' d='M480 130h48V208h-48z'/><path fill='%23cc1f2d' d='M480 104h48v26h-48z'/><path fill='%23fbf3da' d='M479 104h2v26h-2z'/><path fill='%23f1da7c' d='M528 156h48V208h-48z'/><path fill='%23cc1f2d' d='M528 130h48v26h-48z'/><path fill='%23fbf3da' d='M527 130h2v26h-2z'/></svg>"); }
+.pose { position: relative; background: var(--paille); }
+.pose .marches { background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='576' height='208'><path fill='%231b74aa' d='M0 182h48V208h-48z'/><path fill='%23cc1f2d' d='M0 156h48v26h-48z'/><path fill='%23fbf3da' d='M-1 156h2v26h-2z'/><path fill='%231b74aa' d='M48 156h48V208h-48z'/><path fill='%23cc1f2d' d='M48 130h48v26h-48z'/><path fill='%23fbf3da' d='M47 130h2v26h-2z'/><path fill='%231b74aa' d='M96 130h48V208h-48z'/><path fill='%23cc1f2d' d='M96 104h48v26h-48z'/><path fill='%23fbf3da' d='M95 104h2v26h-2z'/><path fill='%231b74aa' d='M144 104h48V208h-48z'/><path fill='%23cc1f2d' d='M144 78h48v26h-48z'/><path fill='%23fbf3da' d='M143 78h2v26h-2z'/><path fill='%231b74aa' d='M192 78h48V208h-48z'/><path fill='%23cc1f2d' d='M192 52h48v26h-48z'/><path fill='%23fbf3da' d='M191 52h2v26h-2z'/><path fill='%231b74aa' d='M240 52h48V208h-48z'/><path fill='%23cc1f2d' d='M240 26h48v26h-48z'/><path fill='%23fbf3da' d='M239 26h2v26h-2z'/><path fill='%231b74aa' d='M288 26h48V208h-48z'/><path fill='%23cc1f2d' d='M288 0h48v26h-48z'/><path fill='%23fbf3da' d='M287 0h2v26h-2z'/><path fill='%231b74aa' d='M336 52h48V208h-48z'/><path fill='%23cc1f2d' d='M336 26h48v26h-48z'/><path fill='%23fbf3da' d='M335 26h2v26h-2z'/><path fill='%231b74aa' d='M384 78h48V208h-48z'/><path fill='%23cc1f2d' d='M384 52h48v26h-48z'/><path fill='%23fbf3da' d='M383 52h2v26h-2z'/><path fill='%231b74aa' d='M432 104h48V208h-48z'/><path fill='%23cc1f2d' d='M432 78h48v26h-48z'/><path fill='%23fbf3da' d='M431 78h2v26h-2z'/><path fill='%231b74aa' d='M480 130h48V208h-48z'/><path fill='%23cc1f2d' d='M480 104h48v26h-48z'/><path fill='%23fbf3da' d='M479 104h2v26h-2z'/><path fill='%231b74aa' d='M528 156h48V208h-48z'/><path fill='%23cc1f2d' d='M528 130h48v26h-48z'/><path fill='%23fbf3da' d='M527 130h2v26h-2z'/></svg>"); margin-top: 1rem; }
+
+.corps { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(2rem, 5vw, 5rem); align-items: center; padding: 3rem var(--bord) 0; }
+.corps img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: 62% 50%; border-radius: .7rem; display: block; }
+ol { margin-top: 1.4rem; padding: 0; list-style: none; counter-reset: pas; }
+li { counter-increment: pas; display: grid; grid-template-columns: 2.6rem 1fr; padding-block: .55rem; }
+li::before { content: counter(pas); font: 700 1.7rem/1.15 "Arial Rounded MT Bold", ui-rounded, sans-serif; color: var(--rouge); }
+
+footer { color: #fff; padding: 1.5rem var(--bord) 4rem; }
+footer p { max-width: 34em; margin-top: .8rem; }
+footer .petit { margin-top: 2.6rem; font-size: 1rem; }
+
+@media (max-width: 800px) {
+  .ciel > img { height: 68svh; min-height: 26rem; object-position: 78% 20%; }
+  .marches { background-position: calc(50% + 288px) 100%; }
+  .ciel .marches { position: relative; margin-top: -208px; }
+  .mots { position: static; width: auto; background: var(--paille); padding: 1rem var(--bord) 0; margin-top: -1px; }
+  .corps { grid-template-columns: 1fr; padding-top: 3.5rem; }
+  .pose .marches { margin-top: 0; }
+}
+</style>
+</head>
+<body>
+<header class="ciel">
+  <img src="ciel.jpg" width="1920" height="1080" alt="Une montgolfière bleue, rouge et jaune, ornée d'une tête de chat noir, quitte un pré à Cravanche.">
+  <div class="marches" aria-hidden="true"></div>
+  <div class="mots">
+    <h1>Au-dessus de Belfort</h1>
+    <p>Un vol libre en montgolfière, de Lure à Grandvillars et du Ballon d'Alsace au Lion, avec le vent des vallées.</p>
+    <a class="prendre" href="https://github.com/poitch/belfort-releases/releases/download/app/Belfort.dmg">Télécharger pour Mac</a>
+    <p class="petit">652&nbsp;Mo. Il faut un Mac à puce Apple (M1 ou plus récent) et macOS&nbsp;12 ou plus récent.</p>
+  </div>
+</header>
+<main class="pose">
+  <div class="corps">
+    <section>
+      <h2>Installer</h2>
+      <ol>
+        <li>Ouvrez le fichier téléchargé, «&nbsp;Belfort.dmg&nbsp;».</li>
+        <li>Glissez «&nbsp;Au-dessus de Belfort&nbsp;» sur le dossier Applications.</li>
+        <li>Lancez-le depuis Applications. La première fois, le Mac demande confirmation&nbsp;: cliquez sur Ouvrir.</li>
+      </ol>
+    </section>
+    <img src="lion.jpg" width="1440" height="1080" alt="Le Lion de Belfort et le château, vus de la nacelle.">
+  </div>
+  <div class="marches" aria-hidden="true"></div>
+</main>
+<footer>
+  <h2>Et ensuite&nbsp;?</h2>
+  <p>Quand une nouvelle version sort, l'écran de départ la propose. Cliquez sur «&nbsp;Mettre à jour&nbsp;»&nbsp;: il n'y a rien à retélécharger ici.</p>
+  <p class="petit">Relief et bâtiments&nbsp;: IGN, Licence Ouverte.</p>
+</footer>
+</body>
+</html>
